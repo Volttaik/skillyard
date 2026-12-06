@@ -1,0 +1,120 @@
+@import url("https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700;12..96,800&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 150 20% 98%;
+    --foreground: 230 20% 10%;
+    --muted: 150 12% 94%;
+    --muted-foreground: 228 8% 42%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 230 20% 10%;
+    --border: 150 10% 88%;
+    --input: 150 10% 86%;
+    --card: 0 0% 100%;
+    --card-foreground: 230 20% 10%;
+    --primary: 158 84% 36%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 0 0% 95%;
+    --secondary-foreground: 0 0% 10%;
+    --accent: 158 60% 94%;
+    --accent-foreground: 158 84% 22%;
+    --destructive: 0 74% 46%;
+    --destructive-foreground: 210 40% 98%;
+    --ring: 158 84% 36%;
+
+    --radius: 5px;
+
+    --chart-1: 158 84% 39%;
+    --chart-2: 42 95% 55%;
+    --chart-3: 0 0% 60%;
+    --chart-4: 10 85% 45%;
+    --chart-5: 45 95% 60%;
+
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 240 5.3% 26.1%;
+    --sidebar-primary: 240 5.9% 10%;
+    --sidebar-primary-foreground: 0 0% 98%;
+    --sidebar-accent: 240 4.8% 95.9%;
+    --sidebar-accent-foreground: 240 5.9% 10%;
+    --sidebar-border: 220 13% 91%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+
+    --font-sans: 'Bricolage Grotesque', 'Helvetica Neue', sans-serif;
+    --font-mono: 'Courier New', monospace;
+
+    --shadow-x: 0px;
+    --shadow-y: 2px;
+    --shadow-blur: 8px;
+    --shadow-spread: 0px;
+    --shadow-opacity: 0.25;
+    --shadow-color: #000000;
+    --shadow-rgb: 0 0 0;
+
+    --shadow-2xs: var(--shadow-x) var(--shadow-y) var(--shadow-blur) var(--shadow-spread) rgb(var(--shadow-rgb) / calc(var(--shadow-opacity) * 0.5));
+    --shadow-xs: var(--shadow-x) var(--shadow-y) var(--shadow-blur) var(--shadow-spread) rgb(var(--shadow-rgb) / calc(var(--shadow-opacity) * 0.5));
+    --shadow-sm: var(--shadow-x) var(--shadow-y) var(--shadow-blur) var(--shadow-spread) rgb(var(--shadow-rgb) / var(--shadow-opacity)), var(--shadow-x) calc(var(--shadow-y) / 4) calc(var(--shadow-blur) / 2) calc(var(--shadow-spread) - 1px) rgb(var(--shadow-rgb) / var(--shadow-opacity));
+    --shadow: var(--shadow-x) var(--shadow-y) var(--shadow-blur) var(--shadow-spread) rgb(var(--shadow-rgb) / var(--shadow-opacity)), var(--shadow-x) calc(var(--shadow-y) / 2) calc(var(--shadow-blur) / 2) calc(var(--shadow-spread) - 1px) rgb(var(--shadow-rgb) / var(--shadow-opacity));
+    --shadow-md: var(--shadow-x) var(--shadow-y) var(--shadow-blur) var(--shadow-spread) rgb(var(--shadow-rgb) / var(--shadow-opacity)), var(--shadow-x) calc(var(--shadow-y) / 2) calc(var(--shadow-blur) * 2) calc(var(--shadow-spread) - 1px) rgb(var(--shadow-rgb) / var(--shadow-opacity));
+    --shadow-lg: var(--shadow-x) var(--shadow-y) var(--shadow-blur) var(--shadow-spread) rgb(var(--shadow-rgb) / var(--shadow-opacity)), var(--shadow-x) var(--shadow-y) calc(var(--shadow-blur) * 3) calc(var(--shadow-spread) - 1px) rgb(var(--shadow-rgb) / var(--shadow-opacity));
+    --shadow-xl: var(--shadow-x) var(--shadow-y) var(--shadow-blur) var(--shadow-spread) rgb(var(--shadow-rgb) / var(--shadow-opacity)), var(--shadow-x) calc(var(--shadow-y) * 2) calc(var(--shadow-blur) * 5) calc(var(--shadow-spread) - 1px) rgb(var(--shadow-rgb) / var(--shadow-opacity));
+    --shadow-2xl: var(--shadow-x) var(--shadow-y) var(--shadow-blur) var(--shadow-spread) rgb(var(--shadow-rgb) / calc(var(--shadow-opacity) * 2.5));
+  }
+
+  .dark {
+    --background: 160 20% 4%;
+    --foreground: 0 0% 98%;
+    --muted: 160 10% 11%;
+    --muted-foreground: 0 0% 58%;
+    --popover: 160 14% 8%;
+    --popover-foreground: 0 0% 98%;
+    --border: 160 8% 15%;
+    --input: 0 0% 16%;
+    --card: 160 14% 8%;
+    --card-foreground: 0 0% 98%;
+    --primary: 158 84% 42%;
+    --primary-foreground: 160 40% 6%;
+    --secondary: 160 10% 13%;
+    --secondary-foreground: 0 0% 98%;
+    --accent: 158 40% 14%;
+    --accent-foreground: 0 0% 98%;
+    --destructive: 0 75% 52%;
+    --destructive-foreground: 0 0% 100%;
+    --ring: 158 84% 42%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply font-sans antialiased bg-background text-foreground;
+  }
+  .font-display {
+    font-family: var(--font-sans);
+    letter-spacing: -0.035em;
+  }
+  .no-scrollbar::-webkit-scrollbar { display: none; }
+  .no-scrollbar { scrollbar-width: none; }
+  .glow-orange { background: hsl(var(--primary)); }
+}
+
+@keyframes marquee { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+@keyframes marquee-rev { from { transform: translateX(-50%); } to { transform: translateX(0); } }
+@keyframes float-y { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-14px); } }
+.animate-marquee { animation: marquee 40s linear infinite; }
+.animate-marquee-rev { animation: marquee-rev 46s linear infinite; }
+.marquee-pause:hover .animate-marquee, .marquee-pause:hover .animate-marquee-rev { animation-play-state: paused; }
+.animate-float { animation: float-y 6s ease-in-out infinite; }
+@media (prefers-reduced-motion: reduce) { .animate-marquee, .animate-marquee-rev, .animate-float { animation: none; } }
+@keyframes road { from { transform: translateY(-50%); } to { transform: translateY(0); } }
+@keyframes drift-up { from { transform: translateY(0); } to { transform: translateY(-50%); } }
+@keyframes drift-down { from { transform: translateY(-50%); } to { transform: translateY(0); } }
+.animate-road { animation: road 60s linear infinite; }
+.animate-drift-up { animation: drift-up 50s linear infinite; }
+.animate-drift-down { animation: drift-down 50s linear infinite; }
+@media (prefers-reduced-motion: reduce) { .animate-road, .animate-drift-up, .animate-drift-down { animation: none; } }
