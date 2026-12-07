@@ -6,14 +6,14 @@ type Icon = ComponentType<SVGProps<SVGSVGElement>>;
 export type Category = { slug: string; name: string; icon: Icon; hue: number };
 
 export const CATEGORIES: Category[] = [
-  { slug: 'web-development', name: 'Web Development', icon: Code, hue: 158 },
+  { slug: 'web-development', name: 'Web Development', icon: Code, hue: 268 },
   { slug: 'affiliate-marketing', name: 'Affiliate Marketing', icon: ChartLineArrowUp, hue: 42 },
   { slug: 'writing', name: 'Writing', icon: Pencil, hue: 200 },
   { slug: 'design', name: 'UI/UX Design', icon: Palette, hue: 320 },
   { slug: 'digital-marketing', name: 'Digital Marketing', icon: Megaphone, hue: 12 },
   { slug: 'data', name: 'Data & Analytics', icon: Database, hue: 230 },
   { slug: 'business', name: 'Business', icon: Briefcase, hue: 90 },
-  { slug: 'other', name: 'Other', icon: GraduationCap, hue: 170 },
+  { slug: 'other', name: 'Other', icon: GraduationCap, hue: 285 },
 ];
 
 export const getCategory = (slug: string) => CATEGORIES.find(c => c.slug === slug) ?? CATEGORIES[CATEGORIES.length - 1];

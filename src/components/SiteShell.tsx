@@ -13,7 +13,14 @@ export type ShellUser = { name: string; email: string } | null;
 export function LogoMark({ className = 'h-7 w-7' }: { className?: string }) {
   return (
     <svg viewBox="0 0 32 32" className={className} aria-hidden>
-      <rect width="32" height="32" rx="8" fill="hsl(158 84% 39%)" />
+      <defs>
+        <linearGradient id="logo-gradient" x1="0" y1="0" x2="32" y2="32" gradientUnits="userSpaceOnUse">
+          <stop stopColor="hsl(255 85% 52%)" />
+          <stop offset="0.5" stopColor="hsl(275 80% 56%)" />
+          <stop offset="1" stopColor="hsl(298 72% 54%)" />
+        </linearGradient>
+      </defs>
+      <rect width="32" height="32" rx="8" fill="url(#logo-gradient)" />
       <path d="M16 7 4 13l12 6 12-6z" fill="#0b0f0d" />
       <path d="M9 16.5v5c0 1.8 3.1 3.5 7 3.5s7-1.7 7-3.5v-5L16 20z" fill="#0b0f0d" />
       <path d="M27 13v6" stroke="hsl(42 95% 55%)" strokeWidth="2" strokeLinecap="round" />

@@ -6,32 +6,34 @@
 
 @layer base {
   :root {
-    --background: 150 20% 98%;
-    --foreground: 230 20% 10%;
-    --muted: 150 12% 94%;
-    --muted-foreground: 228 8% 42%;
+    --background: 265 30% 99%;
+    --foreground: 265 30% 12%;
+    --muted: 265 20% 95%;
+    --muted-foreground: 265 10% 42%;
     --popover: 0 0% 100%;
-    --popover-foreground: 230 20% 10%;
-    --border: 150 10% 88%;
-    --input: 150 10% 86%;
+    --popover-foreground: 265 30% 12%;
+    --border: 265 15% 89%;
+    --input: 265 15% 86%;
     --card: 0 0% 100%;
-    --card-foreground: 230 20% 10%;
-    --primary: 158 84% 36%;
+    --card-foreground: 265 30% 12%;
+    --primary: 268 78% 52%;
     --primary-foreground: 0 0% 100%;
     --secondary: 0 0% 95%;
     --secondary-foreground: 0 0% 10%;
-    --accent: 158 60% 94%;
-    --accent-foreground: 158 84% 22%;
+    --accent: 268 70% 95%;
+    --accent-foreground: 268 65% 32%;
     --destructive: 0 74% 46%;
     --destructive-foreground: 210 40% 98%;
-    --ring: 158 84% 36%;
+    --ring: 268 78% 52%;
+
+    --gradient-primary: linear-gradient(135deg, hsl(255 85% 52%) 0%, hsl(275 80% 56%) 50%, hsl(298 72% 54%) 100%);
 
     --radius: 5px;
 
-    --chart-1: 158 84% 39%;
+    --chart-1: 268 78% 60%;
     --chart-2: 42 95% 55%;
     --chart-3: 0 0% 60%;
-    --chart-4: 10 85% 45%;
+    --chart-4: 300 72% 55%;
     --chart-5: 45 95% 60%;
 
     --sidebar-background: 0 0% 98%;
@@ -65,25 +67,26 @@
   }
 
   .dark {
-    --background: 160 20% 4%;
+    --background: 268 25% 5%;
     --foreground: 0 0% 98%;
-    --muted: 160 10% 11%;
-    --muted-foreground: 0 0% 58%;
-    --popover: 160 14% 8%;
+    --muted: 268 15% 12%;
+    --muted-foreground: 0 0% 60%;
+    --popover: 268 20% 8%;
     --popover-foreground: 0 0% 98%;
-    --border: 160 8% 15%;
-    --input: 0 0% 16%;
-    --card: 160 14% 8%;
+    --border: 268 12% 16%;
+    --input: 0 0% 18%;
+    --card: 268 20% 8%;
     --card-foreground: 0 0% 98%;
-    --primary: 158 84% 42%;
-    --primary-foreground: 160 40% 6%;
-    --secondary: 160 10% 13%;
+    --primary: 268 85% 65%;
+    --primary-foreground: 268 45% 8%;
+    --secondary: 268 12% 14%;
     --secondary-foreground: 0 0% 98%;
-    --accent: 158 40% 14%;
+    --accent: 268 40% 18%;
     --accent-foreground: 0 0% 98%;
     --destructive: 0 75% 52%;
     --destructive-foreground: 0 0% 100%;
-    --ring: 158 84% 42%;
+    --ring: 268 85% 65%;
+    --gradient-primary: linear-gradient(135deg, hsl(258 82% 58%) 0%, hsl(278 80% 61%) 50%, hsl(300 74% 60%) 100%);
   }
 }
 
@@ -101,6 +104,8 @@
   .no-scrollbar::-webkit-scrollbar { display: none; }
   .no-scrollbar { scrollbar-width: none; }
   .glow-orange { background: hsl(var(--primary)); }
+  /* Primary fills render as the brand gradient (color tokens stay solid for text/borders). */
+  .bg-primary { background-image: var(--gradient-primary); }
 }
 
 @keyframes marquee { from { transform: translateX(0); } to { transform: translateX(-50%); } }

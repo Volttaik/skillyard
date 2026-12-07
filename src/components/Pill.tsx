@@ -14,7 +14,7 @@ export function PillLink({ href, children, variant = 'light', className }: {
       className={cn(
         'group inline-flex h-9 items-center gap-2.5 rounded-[5px] pl-4 pr-1 text-[13px] font-semibold transition-colors',
         variant === 'light' && 'bg-white text-black hover:bg-neutral-200',
-        variant === 'primary' && 'bg-primary text-primary-foreground hover:bg-[hsl(158_84%_32%)]',
+        variant === 'primary' && 'bg-primary text-primary-foreground hover:brightness-110',
         variant === 'dark' && 'bg-secondary text-foreground hover:bg-muted',
         className,
       )}>
